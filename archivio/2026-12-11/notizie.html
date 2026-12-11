@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Notizie AI e Cybersecurity</title><style>
+:root{--sfondo:#f6f7f9;--carta:#fff;--testo:#1b1f24;--tenue:#5d6670;--bordo:#e3e6ea;
+--accento:#3b5bdb;--su:#1f8a4c;--giu:#c92a2a;--su-bg:#e6f4ec;--giu-bg:#fbe9e9;
+--conf:#1f8a4c;--conf-bg:#e6f4ec;--poss:#8a6d1f;--poss-bg:#fbf3dc;--ipo-bg:#eef1fb}
+@media (prefers-color-scheme:dark){:root{--sfondo:#111418;--carta:#1a1e24;--testo:#e8eaed;
+--tenue:#9aa3ad;--bordo:#2b3139;--accento:#7c95f0;--su:#4cc27f;--giu:#f06b6b;--su-bg:#16301f;
+--giu-bg:#3a1a1a;--conf:#4cc27f;--conf-bg:#16301f;--poss:#e0c26a;--poss-bg:#332a12;--ipo-bg:#1f2540}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sfondo);color:var(--testo);
+font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:16px}
+header{padding:8px 0 4px}
+h1{font-size:1.5rem;margin:0 0 2px}
+h2{font-size:1.1rem;margin:28px 0 10px}
+.sotto{color:var(--tenue);font-size:.9rem}
+nav{display:flex;gap:8px;margin:12px 0 4px;flex-wrap:wrap}
+nav a{padding:6px 12px;border-radius:999px;border:1px solid var(--bordo);color:var(--testo);
+text-decoration:none;font-size:.9rem;background:var(--carta)}
+nav a.attivo{background:var(--accento);border-color:var(--accento);color:#fff}
+.carta{background:var(--carta);border:1px solid var(--bordo);border-radius:14px;padding:14px 16px;margin:10px 0}
+.griglia{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.griglia .carta{margin:0}
+.codice{font-weight:700;font-size:1.05rem}
+.nome{color:var(--tenue);font-size:.82rem}
+.prezzo{font-size:1.35rem;font-weight:600;margin-top:4px}
+.var{font-weight:600;padding:1px 7px;border-radius:6px;font-size:.88rem;white-space:nowrap}
+.su{color:var(--su);background:var(--su-bg)}.giu{color:var(--giu);background:var(--giu-bg)}
+.neutro{color:var(--tenue)}
+.riga{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:.9rem;margin-top:4px}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:999px;letter-spacing:.02em}
+.conf{color:var(--conf);background:var(--conf-bg)}.poss{color:var(--poss);background:var(--poss-bg)}
+.segnale{color:var(--accento);border:1px solid var(--accento)}
+svg.grafico{width:100%;height:auto;display:block;margin-top:8px}
+svg .linea{fill:none;stroke:var(--accento);stroke-width:2}
+svg .area{fill:var(--accento);opacity:.08}
+svg .rif{stroke:var(--tenue);stroke-width:1;stroke-dasharray:4 4}
+svg .punto{fill:var(--accento)}
+svg text{fill:var(--tenue);font-size:10px}
+.tabella{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.88rem}
+th,td{padding:7px 6px;border-bottom:1px solid var(--bordo);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+th{color:var(--tenue);font-weight:600}
+tr.gruppo td{font-weight:700;padding-top:14px;color:var(--testo)}
+.causa{margin:8px 0;padding-left:2px}
+.causa a,.fonti a{color:var(--accento);word-break:break-word}
+ul.semplice{margin:6px 0;padding-left:18px}
+.testo-ai{border-left:3px solid var(--accento)}
+.etichetta-ai{font-size:.75rem;color:var(--tenue);text-transform:uppercase;letter-spacing:.05em}
+.tema{background:var(--accento);color:#fff;border:none}
+.tema .etichetta-ai{color:#fff;opacity:.8}
+.notizia h3{margin:6px 0 6px;font-size:1.08rem;line-height:1.35}
+.ipotesi{background:var(--ipo-bg);border-radius:10px;padding:10px 12px;margin-top:10px;font-size:.93rem}
+.fonti{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.fonti a{font-size:.8rem;border:1px solid var(--bordo);border-radius:999px;padding:3px 10px;text-decoration:none}
+.avvisi{border-color:var(--poss);color:var(--poss)}
+footer{color:var(--tenue);font-size:.8rem;margin:30px 0 20px}
+</style></head>
+<body><main>
+<header><h1>Notizie AI e Cybersecurity</h1>
+<div class="sotto">venerdì 11 dicembre 2026 · aggiornato alle 21:20</div>
+<nav><a href="etf.html" class="">📊 ETF</a><a href="notizie.html" class="attivo">📰 Notizie</a><a href="../../archivio.html" class="">📚 Giorni passati</a></nav></header><div class="carta avvisi">📚 Pagina dell'archivio: report di venerdì 11/12/2026. <a href="../../etf.html">Vai al report di oggi</a></div>
+<div class="carta tema"><div class="etichetta-ai">💡 Il tema del giorno</div><div style="font-size:1.1rem;font-weight:600">Microsoft rilascia patch emergenziale per la vulnerabilità IIS sfruttata in massa.</div></div>
+<div class="sotto">Notizie delle ultime 24 ore (da ieri alle 21:20), solo se confermate da almeno 2 testate affidabili. Esaminati 81 articoli da 17 fonti.</div>
+<div class="carta notizia"><div class="riga"><span>🛡️ <span class="badge conf">CONFERMATO</span></span><span class="sotto">3 fonti</span></div><h3>1. Microsoft rilascia patch emergenziale per vulnerabilità IIS sfruttata in massa</h3><p>Microsoft ha pubblicato un aggiornamento di sicurezza fuori banda per una vulnerabilità critica del servizio IIS già stata sfruttata da attaccanti. Attualmente, questa falla e altre simili come CVE-2026-145705 sono oggetto di indagini attive da parte di gruppi malevoli, con migliaia di organizzazioni colpite.</p><div class="ipotesi"><div class="etichetta-ai">🔮 Cosa potrebbe succedere – ipotesi dell'AI, non un fatto</div>È possibile che gli attacchi continuino a intensificarsi anche dopo l&#x27;applicazione della patch, poiché i criminali potrebbero cercare alternative per aggirare le correzioni. Potrebbe essere necessario un intervento più ampio oltre alla semplice applicazione degli aggiornamenti.</div><div class="fonti"><a href="https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/" target="_blank" rel="noopener">Ars Technica · ieri 22:02 ↗</a><a href="https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html" target="_blank" rel="noopener">The Hacker News · 06:03 ↗</a><a href="https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys" target="_blank" rel="noopener">Dark Reading · 19:26 ↗</a></div></div>
+<div class="carta notizia"><div class="riga"><span>🛡️ <span class="badge conf">CONFERMATO</span></span><span class="sotto">3 fonti</span></div><h3>2. GitHub conferma esposizione dei dati dei clienti in attacco di maggio</h3><p>GitHub ha confermato che un attacco alla catena di approvvigionamento avvenuto nel maggio 2026 ha portato alla violazione di circa 4.300 repository interni. La società, proprietaria da Microsoft, ha notificato i clienti colpiti dopo aver completato una revisione indipendente che ha rivelato la presenza di nomi, contatti aziendali e dettagli degli account.</p><div class="ipotesi"><div class="etichetta-ai">🔮 Cosa potrebbe succedere – ipotesi dell'AI, non un fatto</div>È possibile che le aziende colpite debbano ora valutare l&#x27;implementazione di misure di sicurezza aggiuntive per proteggere i propri dati sensibili. Potrebbe essere necessario un periodo di tempo significativo prima che gli utenti possano ripristinare la fiducia nella piattaforma.</div><div class="fonti"><a href="https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/" target="_blank" rel="noopener">BleepingComputer · 11:58 ↗</a><a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html" target="_blank" rel="noopener">The Hacker News · 13:00 ↗</a><a href="https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/" target="_blank" rel="noopener">SecurityWeek · 14:32 ↗</a></div></div>
+<div class="carta notizia"><div class="riga"><span>🛡️ <span class="badge conf">CONFERMATO</span></span><span class="sotto">2 fonti</span></div><h3>3. Violazione dati per Ryanair: 500.000 passeggeri interessati</h3><p>Ryanair ha rivelato una violazione dei dati avvenuta presso il proprio fornitore di servizi di pagamento, Apexx, che ha esposto le informazioni personali di circa 500.000 passeggeri. La compagnia aerea irlandese specifica che non ci sono stati problemi con i propri sistemi informatici interni.</p><div class="ipotesi"><div class="etichetta-ai">🔮 Cosa potrebbe succedere – ipotesi dell'AI, non un fatto</div>È possibile che i passeggeri interessati debbano prendere precauzioni aggiuntive per proteggere la propria identità e i propri dati finanziari. Potrebbe essere necessario monitorare eventuali attività sospette sui propri conti bancari o carte di credito.</div><div class="fonti"><a href="https://www.ansa.it/sito/notizie/economia/2026/12/11/violazione-dei-dati-per-ryanair-interessati-500.000-passeggeri_44ed9eec-edbe-4617-9e73-23b2256dbe79.html" target="_blank" rel="noopener">ANSA · 20:18 ↗</a><a href="https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/" target="_blank" rel="noopener">BleepingComputer · 21:16 ↗</a></div></div>
+<div class="carta notizia"><div class="riga"><span>🛡️ <span class="badge conf">CONFERMATO</span></span><span class="sotto">2 fonti</span></div><h3>4. Attacco a US Cyber Command e criticità nel software del Pentagono</h3><p>Hacker sconosciuti avrebbero violato due reti interne di US Cyber Command, l&#x27;agenzia che coordina le operazioni cyberspaziali militari statunitensi. Parallelamente, il Dipartimento della Difesa sta affrontando criticità legate alla propria catena di approvvigionamento software.</p><div class="ipotesi"><div class="etichetta-ai">🔮 Cosa potrebbe succedere – ipotesi dell'AI, non un fatto</div>È possibile che questi episodi rivelino una crescente pressione sulle infrastrutture digitali della Difesa americana e metta in luce le sfide relative alla resilienza nazionale nel cyberspazio.</div><div class="fonti"><a href="https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/" target="_blank" rel="noopener">BleepingComputer · 08:04 ↗</a><a href="https://www.cybersecurity360.it/nuove-minacce/us-cyber-command-sotto-attacco-quando-anche-chi-difende-il-cyberspazio-diventa-un-bersaglio/" target="_blank" rel="noopener">Cybersecurity360 · 17:25 ↗</a></div></div>
+<div class="carta notizia"><div class="riga"><span>🛡️ <span class="badge conf">CONFERMATO</span></span><span class="sotto">2 fonti</span></div><h3>5. FBI: violazione dati su 100.000 persone</h3><p>Un legislatore ha dichiarato che un attacco hacker al portale di lavoro dell&#x27;FBI ha compromesso le informazioni personali di almeno 100.000 individui, inclusi personale della Casa Bianca, giudici federali e staff del Congresso. Il rappresentante Jamie Raskin accusa il direttore dell&#x27;FBI di tentare di coprire un secondo incidente di dati avvenuto quest&#x27;anno.</p><div class="ipotesi"><div class="etichetta-ai">🔮 Cosa potrebbe succedere – ipotesi dell'AI, non un fatto</div>È possibile che l&#x27;accusa di copertura si trasformi in un&#x27;indagine interna più approfondita all&#x27;interno dell&#x27;agenzia. Potrebbe verificarsi una maggiore trasparenza riguardo alle misure di sicurezza adottate dall&#x27;FBI negli ultimi mesi.</div><div class="fonti"><a href="https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/" target="_blank" rel="noopener">TechCrunch · ieri 22:09 ↗</a><a href="https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/" target="_blank" rel="noopener">SecurityWeek · 09:15 ↗</a></div></div>
+<footer>Titoli, riassunti e ipotesi sono scritti da un'AI locale (Ollama) a partire dagli articoli citati: in caso di dubbio fa fede la fonte originale. Le ipotesi su cosa potrebbe succedere sono deduzioni, non fatti, e non sono consigli di investimento.</footer>
+</main></body></html>
