@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Notizie AI e Cybersecurity</title><style>
+:root{--sfondo:#f6f7f9;--carta:#fff;--testo:#1b1f24;--tenue:#5d6670;--bordo:#e3e6ea;
+--accento:#3b5bdb;--su:#1f8a4c;--giu:#c92a2a;--su-bg:#e6f4ec;--giu-bg:#fbe9e9;
+--conf:#1f8a4c;--conf-bg:#e6f4ec;--poss:#8a6d1f;--poss-bg:#fbf3dc;--ipo-bg:#eef1fb}
+@media (prefers-color-scheme:dark){:root{--sfondo:#111418;--carta:#1a1e24;--testo:#e8eaed;
+--tenue:#9aa3ad;--bordo:#2b3139;--accento:#7c95f0;--su:#4cc27f;--giu:#f06b6b;--su-bg:#16301f;
+--giu-bg:#3a1a1a;--conf:#4cc27f;--conf-bg:#16301f;--poss:#e0c26a;--poss-bg:#332a12;--ipo-bg:#1f2540}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sfondo);color:var(--testo);
+font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:16px}
+header{padding:8px 0 4px}
+h1{font-size:1.5rem;margin:0 0 2px}
+h2{font-size:1.1rem;margin:28px 0 10px}
+.sotto{color:var(--tenue);font-size:.9rem}
+nav{display:flex;gap:8px;margin:12px 0 4px;flex-wrap:wrap}
+nav a{padding:6px 12px;border-radius:999px;border:1px solid var(--bordo);color:var(--testo);
+text-decoration:none;font-size:.9rem;background:var(--carta)}
+nav a.attivo{background:var(--accento);border-color:var(--accento);color:#fff}
+.carta{background:var(--carta);border:1px solid var(--bordo);border-radius:14px;padding:14px 16px;margin:10px 0}
+.griglia{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.griglia .carta{margin:0}
+.codice{font-weight:700;font-size:1.05rem}
+.nome{color:var(--tenue);font-size:.82rem}
+.prezzo{font-size:1.35rem;font-weight:600;margin-top:4px}
+.var{font-weight:600;padding:1px 7px;border-radius:6px;font-size:.88rem;white-space:nowrap}
+.su{color:var(--su);background:var(--su-bg)}.giu{color:var(--giu);background:var(--giu-bg)}
+.neutro{color:var(--tenue)}
+.riga{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:.9rem;margin-top:4px}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:999px;letter-spacing:.02em}
+.conf{color:var(--conf);background:var(--conf-bg)}.poss{color:var(--poss);background:var(--poss-bg)}
+.segnale{color:var(--accento);border:1px solid var(--accento)}
+svg.grafico{width:100%;height:auto;display:block;margin-top:8px}
+svg .linea{fill:none;stroke:var(--accento);stroke-width:2}
+svg .area{fill:var(--accento);opacity:.08}
+svg .rif{stroke:var(--tenue);stroke-width:1;stroke-dasharray:4 4}
+svg .punto{fill:var(--accento)}
+svg text{fill:var(--tenue);font-size:10px}
+.tabella{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.88rem}
+th,td{padding:7px 6px;border-bottom:1px solid var(--bordo);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+th{color:var(--tenue);font-weight:600}
+tr.gruppo td{font-weight:700;padding-top:14px;color:var(--testo)}
+.causa{margin:8px 0;padding-left:2px}
+.causa a,.fonti a{color:var(--accento);word-break:break-word}
+ul.semplice{margin:6px 0;padding-left:18px}
+.testo-ai{border-left:3px solid var(--accento)}
+.etichetta-ai{font-size:.75rem;color:var(--tenue);text-transform:uppercase;letter-spacing:.05em}
+.tema{background:var(--accento);color:#fff;border:none}
+.tema .etichetta-ai{color:#fff;opacity:.8}
+.notizia h3{margin:6px 0 6px;font-size:1.08rem;line-height:1.35}
+.ipotesi{background:var(--ipo-bg);border-radius:10px;padding:10px 12px;margin-top:10px;font-size:.93rem}
+.fonti{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.fonti a{font-size:.8rem;border:1px solid var(--bordo);border-radius:999px;padding:3px 10px;text-decoration:none}
+.avvisi{border-color:var(--poss);color:var(--poss)}
+footer{color:var(--tenue);font-size:.8rem;margin:30px 0 20px}
+</style></head>
+<body><main>
+<header><h1>Notizie AI e Cybersecurity</h1>
+<div class="sotto">giovedì 31 dicembre 2026 · aggiornato alle 11:00</div>
+<nav><a href="etf.html" class="">📊 ETF</a><a href="notizie.html" class="attivo">📰 Notizie</a><a href="../../archivio.html" class="">📚 Giorni passati</a></nav></header><div class="carta avvisi">📚 Pagina dell'archivio: report di giovedì 31/12/2026. <a href="../../etf.html">Vai al report di oggi</a></div>
+<div class="carta tema"><div class="etichetta-ai">💡 Il tema del giorno</div><div style="font-size:1.1rem;font-weight:600">L&#x27;NSA avvisa rischi per algoritmi crittografici scoperti dall&#x27;IA</div></div>
+<div class="sotto">Notizie delle ultime 24 ore (da ieri alle 11:00), solo se confermate da almeno 2 testate affidabili. Esaminati 43 articoli da 17 fonti.</div>
+<div class="carta notizia"><div class="riga"><span>🤖🛡️ <span class="badge conf">CONFERMATO</span></span><span class="sotto">3 fonti</span></div><h3>1. Anthropic blocca attacco hacker simile a quello di Google</h3><p>Il CEO Dario Amodei ha annunciato che Anthropic ha impedito un tentativo di intrusione. L&#x27;azienda non ha riscontrato impatti sul codice sorgente né sui dati dei clienti e dei dipendenti, come confermato da Reuters citando una fonte vicina alla questione.</p><div class="ipotesi"><div class="etichetta-ai">🔮 Cosa potrebbe succedere – ipotesi dell'AI, non un fatto</div>È possibile che l&#x27;azienda rafforzi ulteriormente le sue misure di sicurezza dopo aver rilevato un attacco simile a quello che ha portato al furto del codice di Gemini 4 di Google. Potrebbe essere necessario monitorare attentamente se altri tentativi simili si ripresenteranno nel futuro.</div><div class="fonti"><a href="https://www.ansa.it/sito/notizie/mondo/2026/12/31/lallarme-da-anthropic-abbiamo-impedito-un-attacco-hacker_29e0d73e-e7c4-49af-8eea-7bb4ecb988a9.html" target="_blank" rel="noopener">ANSA · 07:19 ↗</a><a href="https://www.ilsole24ore.com/art/anthropic-abbiamo-impedito-attacco-hacker-AJvr9X1C" target="_blank" rel="noopener">Il Sole 24 Ore · 07:40 ↗</a><a href="https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html" target="_blank" rel="noopener">The Hacker News · 09:51 ↗</a></div></div>
+<div class="carta notizia"><div class="riga"><span>🤖🛡️ <span class="badge conf">CONFERMATO</span></span><span class="sotto">3 fonti</span></div><h3>2. Hacker rubano codice di Gemini 4</h3><p>Un gruppo di criminali hacker ha violato un ambiente di test su cloud per sottrarre il codice sorgente di due versioni del modello Gemini 4. L&#x27;indagine è condotta dalle forze dell&#x27;ordine, tra cui l&#x27;FBI, mentre Google collabora con le autorità senza ancora specificare se sono stati acquisiti anche i dati addestrati dall&#x27;intelligenza artificiale.</p><div class="ipotesi"><div class="etichetta-ai">🔮 Cosa potrebbe succedere – ipotesi dell'AI, non un fatto</div>È possibile che la situazione si aggravi se verranno rivelate ulteriori informazioni sulla portata dei dati rubati. Potrebbe verificarsi un aumento delle minacce cyberatiche mirate ai sistemi di intelligenza artificiale avanzata.</div><div class="fonti"><a href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">BBC · ieri 11:47 ↗</a><a href="https://www.repubblica.it/tecnologia/2026/12/30/news/google_criminal_hacker_gemini_4_codice-425834762/?rss" target="_blank" rel="noopener">la Repubblica · ieri 12:13 ↗</a><a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi" target="_blank" rel="noopener">The Verge · ieri 15:28 ↗</a></div></div>
+<div class="carta notizia"><div class="riga"><span>🤖🛡️ <span class="badge conf">CONFERMATO</span></span><span class="sotto">3 fonti</span></div><h3>3. NSA avvisa rischi per algoritmi crittografici scoperti dall&#x27;IA</h3><p>L&#x27;agenzia NSA e altre agenzie di sicurezza statunitensi hanno identificato vulnerabilità in quattro algoritmi crittografici ampiamente utilizzati, tra cui ECC, DSA e Diffie-Hellman. Le autorità sostengono che queste debolezze derivano da scoperte matematiche effettuate dai laboratori di intelligenza artificiale e raccomandano un&#x27;attenzione immediata per sostituire tali sistemi con la crittografia post-quantum.</p><div class="ipotesi"><div class="etichetta-ai">🔮 Cosa potrebbe succedere – ipotesi dell'AI, non un fatto</div>È possibile che le organizzazioni informatiche accelerino i processi di aggiornamento verso standard crittografici più sicuri. Potrebbe verificarsi una maggiore pressione sui fornitori tecnologici per garantire la compatibilità con le nuove normative di sicurezza emesse dagli enti statunitensi.</div><div class="fonti"><a href="https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades" target="_blank" rel="noopener">The Record · ieri 23:00 ↗</a><a href="https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/" target="_blank" rel="noopener">BleepingComputer · ieri 23:47 ↗</a><a href="https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/" target="_blank" rel="noopener">SecurityWeek · 09:33 ↗</a></div></div>
+<div class="carta notizia"><div class="riga"><span>🤖 <span class="badge conf">CONFERMATO</span></span><span class="sotto">2 fonti</span></div><h3>4. Wang di Meta si scusa per le sue dichiarazioni sull&#x27;intelligenza artificiale</h3><p>Il capo dell&#x27;IA di Meta, Alexandr Wang, ha ammesso di aver usato un linguaggio offensivo e di aver definito gli esseri umani &#x27;stupidi&#x27;, come emerso da una registrazione audio pubblicata dal New York Times. Wang ha aggiunto che i suoi commenti sono stati presentati fuori contesto durante l&#x27;incontro con i fondatori delle startup della Silicon Valley.</p><div class="ipotesi"><div class="etichetta-ai">🔮 Cosa potrebbe succedere – ipotesi dell'AI, non un fatto</div>È possibile che la situazione si risolva con ulteriori chiarimenti ufficiali da parte di Meta sul significato reale delle sue parole, mentre il settore tecnologico potrebbe vedere un maggiore scrutinio sui discorsi pubblici dei suoi leader.</div><div class="fonti"><a href="https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">BBC · ieri 16:32 ↗</a><a href="https://www.repubblica.it/tecnologia/2026/12/30/news/alexandr_wang_meta_ai_esseri_umani_ritardati-425835434/?rss" target="_blank" rel="noopener">la Repubblica · ieri 16:56 ↗</a></div></div>
+<footer>Titoli, riassunti e ipotesi sono scritti da un'AI locale (Ollama) a partire dagli articoli citati: in caso di dubbio fa fede la fonte originale. Le ipotesi su cosa potrebbe succedere sono deduzioni, non fatti, e non sono consigli di investimento.</footer>
+</main></body></html>
